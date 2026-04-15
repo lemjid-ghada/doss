@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleaned Sidebar - Menu Items Only</title>
+  <!-- Bootstrap 5 CSS (for styling the sidebar, offcanvas, and icons) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 (optional, but used for some icons; original used Tabler icons, but we keep the SVG structure) -->
+  <!-- We'll preserve the existing SVG icons, so no extra CSS needed -->
+  <style>
+    /* Minimal custom styling to mimic original layout */
+    body {
+      background: #f0f2f5;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+    /* Sidebar container style - as per original structure */
+    #miniSidebar {
+      width: 260px;
+      background: #fff;
+      border-radius: 1rem;
+      box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075);
+      padding: 1rem 0;
+      margin: 1rem;
+    }
+    .brand-logo {
+      padding: 0 1.25rem 1rem 1.25rem;
+      border-bottom: 1px solid #e9ecef;
+      margin-bottom: 1rem;
+    }
+    .navbar-nav {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+    }
+    .nav-item {
+      position: relative;
+    }
+    .nav-link {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.6rem 1.25rem;
+      color: #1e293b;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s;
+      border-radius: 0.5rem;
+      margin: 0 0.5rem;
+    }
+    .nav-link:hover {
+      background-color: #f1f5f9;
+      color: #0f172a;
+    }
+    .nav-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+    }
+    .text {
+      flex: 1;
+    }
+    .badge {
+      font-size: 0.65rem;
+      padding: 0.25rem 0.5rem;
+      border-radius: 30px;
+      margin-left: 0.5rem;
+    }
+    .bg-info-subtle {
+      background-color: #e0f2fe;
+      color: #0369a1;
+    }
+    .offcanvasNav .offcanvas-header {
+      border-bottom: 1px solid #e9ecef;
+    }
+    .offcanvas-body ul {
+      margin-top: 0.5rem;
+    }
+    .upgrade-ui, .nav-heading, .nav-line {
+      display: none !important;
+    }
+    /* ensure offcanvas menu items are clean */
+    .offcanvas .nav-link {
+      margin: 0.25rem 1rem;
+    }
+    .site-logo-text {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+<div class="d-flex flex-wrap gap-4 p-4">
+  <!-- ======================== MINI SIDEBAR (DESKTOP) ======================== -->
+  <div id="miniSidebar" class="bg-white rounded-3 shadow-sm">
+    <div class="brand-logo">
+      <a class="d-flex align-items-center gap-2 text-decoration-none" href="#">
+        <!-- logo icon (inline svg) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-brand-dasher">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path d="M12 3v18m-9-9h18" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+        <span class="fw-bold fs-4 site-logo-text">Dasher</span>
+      </a>
+    </div>
+    <ul class="navbar-nav flex-column">
+      <!-- Menu Item (noubie -> menu.html) -->
+      <li class="nav-item">
+        <a class="nav-link" href="menu.html">
+          <span class="nav-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-menu-deep">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M4 6h16" />
+              <path d="M7 12h13" />
+              <path d="M10 18h10" />
+            </svg>
+          </span>
+          <span class="text">Menu</span>
+        </a>
+      </li>
+      <!-- Contacts (conatct.html) with "New" badge (noubie style) -->
+      <li class="nav-item">
+        <a class="nav-link position-relative" href="contact.html">
+          <span class="nav-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-tag">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M7.5 7.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+              <path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3z" />
+            </svg>
+          </span>
+          <span class="text">Contacts
+            <span class="badge bg-info-subtle text-info-emphasis ms-2">New</span>
+          </span>
+        </a>
+      </li>
+      <!-- Clients (cleints.html) -->
+      <li class="nav-item">
+        <a class="nav-link" href="clients.html">
+          <span class="nav-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-file">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+              <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" />
+            </svg>
+          </span>
+          <span class="text">Clients</span>
+        </a>
+      </li>
+      <!-- Commande (commnde.html) -->
+      <li class="nav-item">
+        <a class="nav-link" href="commande.html">
+          <span class="nav-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-external-link">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" />
+              <path d="M11 13l9 -9" />
+              <path d="M15 4h5v5" />
+            </svg>
+          </span>
+          <span class="text">Commande</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ======================== OFF CANVAS NAV (MOBILE / RESPONSIVE) ======================== -->
+  <!-- The offcanvas component replicates the same cleaned menu for consistency -->
+  <div class="offcanvasNav offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <a class="d-flex align-items-center gap-2 text-decoration-none" href="#">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-brand-dasher">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path d="M12 3v18m-9-9h18" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+        <span class="fw-bold fs-4 site-logo-text">Dasher</span>
+      </a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+      <ul class="navbar-nav flex-column">
+        <!-- Menu item (menu.html) -->
+        <li class="nav-item">
+          <a class="nav-link" href="menu.html">
+            <span class="nav-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-menu-deep">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M4 6h16" />
+                <path d="M7 12h13" />
+                <path d="M10 18h10" />
+              </svg>
+            </span>
+            <span class="text">Menu</span>
+          </a>
+        </li>
+        <!-- Contacts (contact.html + new badge) -->
+        <li class="nav-item">
+          <a class="nav-link position-relative" href="contact.html">
+            <span class="nav-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-tag">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M7.5 7.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+                <path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3z" />
+              </svg>
+            </span>
+            <span class="text">Contacts
+              <span class="badge bg-info-subtle text-info-emphasis ms-2">New</span>
+            </span>
+          </a>
+        </li>
+        <!-- Clients (clients.html) -->
+        <li class="nav-item">
+          <a class="nav-link" href="clients.html">
+            <span class="nav-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-file">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+                <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" />
+              </svg>
+            </span>
+            <span class="text">Clients</span>
+          </a>
+        </li>
+        <!-- Commande (commande.html) -->
+        <li class="nav-item">
+          <a class="nav-link" href="commande.html">
+            <span class="nav-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icon-tabler-external-link">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" />
+                <path d="M11 13l9 -9" />
+                <path d="M15 4h5v5" />
+              </svg>
+            </span>
+            <span class="text">Commande</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Optional demo trigger button for offcanvas (to show mobile menu) -->
+  
+</div>
+
+<!-- Bootstrap JS + Popper for offcanvas functionality -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

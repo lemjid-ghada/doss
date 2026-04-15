@@ -10,6 +10,8 @@ export function Navbar() {
     { name: "Home", path: "/" },
     { name: "Menu", path: "/menu" },
     { name: "Reservation", path: "/reservation" },
+    { name: "Contact", path: "/contact" },
+
   ];
 
   const isActive = (path: string) => location.pathname === path;

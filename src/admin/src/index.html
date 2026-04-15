@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  @@include("partials/head/head-meta.html")
+  <title>Restaurant Dashboard</title>
+  <link rel="stylesheet" href="@@webRoot/node_modules/swiper/swiper-bundle.min.css" />
+  @@include("partials/head/head-links.html")
+</head>
+
+<body>
+
+<div>
+  @@include("partials/sidebar-collapse.html")
+
+  <div id="content" class="position-relative h-100">
+
+    @@include("partials/topbar-second.html")
+
+    <div class="custom-container">
+
+      <!-- HEADER -->
+      <div class="row mb-6 g-6">
+        <div class="col-xl-8 col-lg-6">
+          <div class="bg-gradient-mixed p-8 py-10 rounded-3 p-lg-7">
+            <h1 class="fs-3">👨‍🍳 Bonjour Chef,</h1>
+            <p class="mb-0">Bienvenue dans votre dashboard restaurant 🍽️</p>
+            <p>Gérez vos commandes, plats et performances en temps réel.</p>
+            <a href="#!" class="btn btn-dark">Voir Menu</a>
+          </div>
+        </div>
+
+        <div class="col-xl-4 col-lg-6">
+          <div class="card card-lg">
+            <div class="card-body">
+              <h5 class="mb-4">Idées du jour</h5>
+
+              <div class="swiper-container swiper" id="swiper-1">
+                <div class="swiper-wrapper">
+
+                  <div class="swiper-slide">
+                    <h4>Ajouter un menu spécial 🍕</h4>
+                    <p>Proposez une pizza du jour pour augmenter les ventes.</p>
+                    <a class="btn btn-white btn-sm">Voir idée</a>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <h4>Promotion déjeuner 🍔</h4>
+                    <p>Créez une offre burger + boisson.</p>
+                    <a class="btn btn-white btn-sm">Voir idée</a>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <div class="row row-cols-1 row-cols-xl-3 g-6 mb-6">
+
+        <div class="col">
+          <div class="card card-lg">
+            <div class="card-body">
+              <h6>Commandes</h6>
+              <h3>1,245</h3>
+              <span class="text-success">+12%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card card-lg">
+            <div class="card-body">
+              <h6>Chiffre d'affaires</h6>
+              <h3>$18,500</h3>
+              <span class="text-success">+8%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card card-lg">
+            <div class="card-body">
+              <h6>Satisfaction client</h6>
+              <h3>94%</h3>
+              <span class="text-danger">-2%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SALES -->
+      <div class="row g-6 mb-6">
+
+        <div class="col-xl-8">
+          <div class="card card-lg">
+            <div class="card-body">
+              <h5>Ventes des plats 🍽️</h5>
+
+              <div id="totalIncomeChart"></div>
+
+              <table class="table mt-4">
+                <tr><td>Pizza 🍕</td><td>$5,200</td></tr>
+                <tr><td>Burger 🍔</td><td>$3,800</td></tr>
+                <tr><td>Pâtes 🍝</td><td>$2,900</td></tr>
+                <tr><td>Salades 🥗</td><td>$1,200</td></tr>
+              </table>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-4">
+          <div class="card card-lg">
+            <div class="card-body">
+              <h5>Top plats 🔥</h5>
+
+              <ul>
+                <li>🍕 Pizza Margherita</li>
+                <li>🍔 Cheeseburger</li>
+                <li>🍝 Pasta Alfredo</li>
+                <li>🥗 Caesar Salad</li>
+              </ul>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ORDERS -->
+      <div class="row g-6 mb-6">
+
+        <div class="col-xl-8">
+          <div class="card card-lg">
+            <div class="card-body">
+
+              <h5>Commandes récentes 🧾</h5>
+
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Client</th>
+                    <th>Type</th>
+                    <th>Heure</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>#R001</td>
+                    <td>Ahmed</td>
+                    <td>Livraison</td>
+                    <td>12:30</td>
+                    <td>En cours</td>
+                  </tr>
+
+                  <tr>
+                    <td>#R002</td>
+                    <td>Sofia</td>
+                    <td>Sur place</td>
+                    <td>13:00</td>
+                    <td>Servi</td>
+                  </tr>
+
+                  <tr>
+                    <td>#R003</td>
+                    <td>Yassine</td>
+                    <td>À emporter</td>
+                    <td>13:20</td>
+                    <td>Préparation</td>
+                  </tr>
+                </tbody>
+
+              </table>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-4">
+          <div class="card card-lg">
+            <div class="card-body">
+              <h5>Livraisons par zone 📍</h5>
+
+              <div>Centre-ville</div>
+              <div class="progress mb-2"><div class="progress-bar" style="width:60%"></div></div>
+
+              <div>La Marsa</div>
+              <div class="progress mb-2"><div class="progress-bar bg-success" style="width:40%"></div></div>
+
+              <div>Ariana</div>
+              <div class="progress mb-2"><div class="progress-bar bg-info" style="width:30%"></div></div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+@@include("partials/scripts.html")
+
+<script src="@@webRoot/assets/js/vendors/sidebarnav.js"></script>
+<script src="@@webRoot/node_modules/jsvectormap/dist/js/jsvectormap.min.js"></script>
+<script src="@@webRoot/node_modules/apexcharts/dist/apexcharts.min.js"></script>
+<script src="@@webRoot/node_modules/swiper/swiper-bundle.min.js"></script>
+<script src="@@webRoot/assets/js/vendors/swiper.js"></script>
+
+</body>
+</html>
