@@ -2,9 +2,11 @@ import { createBrowserRouter } from "react-router";
 import { HomePage } from "./pages/HomePage";
 import { MenuPage } from "./pages/MenuPage";
 import { ReservationPage } from "./pages/ReservationPage";
+import { OrderPage } from "./pages/OrderPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { ContactPage } from "./pages/ContactPage";
-import Login from "./pages/auth/login";
+import { LoginPage } from "./pages/auth/LoginPage";
+import { RegisterPage } from "./pages/auth/RegisterPage";
 
 export const router = createBrowserRouter([
   {
@@ -20,16 +22,23 @@ export const router = createBrowserRouter([
     Component: ReservationPage,
   },
   {
-    path: "*",
-    Component: NotFoundPage,
+    path: "/orders",
+    Component: OrderPage,
   },
-   {
+  {
     path: "/login",
-    Component: Login,
+    Component: LoginPage,
   },
-   {
+  {
+    path: "/register",
+    Component: RegisterPage,
+  },
+  {
     path: "/contact",
     Component: ContactPage,
   },
-   
+  {
+    path: "*",
+    Component: NotFoundPage,
+  },
 ]);

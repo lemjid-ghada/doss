@@ -9,51 +9,51 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 const featuredDishes = [
   {
     id: 1,
-    name: "Margherita Pizza",
-    price: "$16.99",
-    rating: 4.8,
-    image: "https://images.unsplash.com/photo-1680405620826-83b0f0f61b28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpdGFsaWFuJTIwcGl6emElMjBtYXJnaGVyaXRhfGVufDF8fHx8MTc3MjUyNDA3M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    name: "Brik Tunisien",
+    price: "7.99 DT",
+    rating: 4.9,
+    image: "https://images.unsplash.com/photo-1592134004393-8580299fbb51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxicmlrJTIwdHVuaXNpYW58ZW58MXx8fHwxNzcyNTcxNDUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: 2,
-    name: "Pasta Carbonara",
-    price: "$18.99",
-    rating: 4.9,
-    image: "https://images.unsplash.com/photo-1627207644206-a2040d60ecad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwYXN0YSUyMGNhcmJvbmFyYSUyMGRpc2h8ZW58MXx8fHwxNzcyNTUzMjE0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    name: "Couscous Traditionnel",
+    price: "12.99 DT",
+    rating: 5.0,
+    image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb3VzY291cyUyMHdpdGglMjBtZWF0fGVufDF8fHx8MTc3MjU1ODAyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: 3,
-    name: "Grilled Salmon",
-    price: "$24.99",
-    rating: 4.7,
-    image: "https://images.unsplash.com/photo-1557499305-0af888c3d8ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxncmlsbGVkJTIwc2FsbW9uJTIwcGxhdGV8ZW58MXx8fHwxNzcyNTQzMTkwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    name: "Méchoui Rôti",
+    price: "14.99 DT",
+    rating: 4.9,
+    image: "https://images.unsplash.com/photo-1618857754843-f81f27e6ac38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyb2FzdCUyMGxhbWIlMjB0dW5pc2lhbiUyMHJvYXN0ZWR8ZW58MXx8fHwxNzcyNTcxNDQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
   },
   {
     id: 4,
-    name: "Chocolate Cake",
-    price: "$8.99",
-    rating: 5.0,
-    image: "https://images.unsplash.com/photo-1736840334919-aac2d5af73e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaG9jb2xhdGUlMjBkZXNzZXJ0JTIwY2FrZXxlbnwxfHx8fDE3NzI0NzA5Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    name: "Makroudh Miel",
+    price: "4.99 DT",
+    rating: 4.9,
+    image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYWtyb3VkaCUyMGhvbmV5fGVufDF8fHx8MTc3MjU1ODAyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
   },
 ];
 
 const testimonials = [
   {
     id: 1,
-    name: "Sarah Johnson",
-    comment: "The best Italian food I've ever had! The atmosphere is amazing and the service is impeccable.",
+    name: "Ahmed Saïdi",
+    comment: "La meilleure Brik que j'ai jamais mangée ! L'atmosphère est magnifique et le service impeccable.",
     rating: 5,
   },
   {
     id: 2,
-    name: "Michael Chen",
-    comment: "Absolutely wonderful experience. Every dish was perfectly prepared and beautifully presented.",
+    name: "Lea Martinez",
+    comment: "Une expérience absolument merveilleuse. Chaque plat était parfaitement préparé et magnifiquement présenté.",
     rating: 5,
   },
   {
     id: 3,
-    name: "Emma Davis",
-    comment: "A hidden gem! The pasta carbonara is to die for. Will definitely be coming back.",
+    name: "Fatima Ben Salah",
+    comment: "Un véritable joyau ! Le couscous tunisien est délicieux. Je reviendrai définitivement.",
     rating: 5,
   },
 ];
@@ -76,24 +76,26 @@ export function HomePage() {
         </div>
 
         <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6">
-            Welcome to Savoria
+          <div className="mb-6 text-7xl md:text-8xl animate-bounce">🍽️</div>
+          <h1 className="text-5xl md:text-7xl font-bold mb-2">
+            Benna Tounsiya
           </h1>
+          <p className="text-2xl md:text-3xl mb-2 text-yellow-300 font-semibold">بنّة تونسية</p>
           <p className="text-xl md:text-2xl mb-8 text-gray-200">
-            Where Every Meal is a Masterpiece
+            Saveurs Authentiques de la Tunisie
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/menu"
-              className="bg-[#2d5016] text-white px-8 py-4 rounded-full hover:bg-[#234012] transition-all duration-200 transform hover:scale-105 shadow-lg"
+              className="bg-[#1a5f3f] text-white px-8 py-4 rounded-full hover:bg-[#155537] transition-all duration-200 transform hover:scale-105 shadow-lg font-semibold"
             >
-              Order Now
+              🍽️ Commander Maintenant
             </Link>
             <Link
               to="/reservation"
-              className="bg-[#f5e6d3] text-[#2d5016] px-8 py-4 rounded-full hover:bg-white transition-all duration-200 transform hover:scale-105 shadow-lg"
+              className="bg-white text-[#1a5f3f] px-8 py-4 rounded-full hover:bg-gray-100 transition-all duration-200 transform hover:scale-105 shadow-lg font-semibold border-2 border-[#1a5f3f]"
             >
-              Book a Table
+              📅 Réserver une Table
             </Link>
           </div>
         </div>
@@ -104,10 +106,10 @@ export function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Featured Dishes
+              Nos Spécialités 🌿
             </h2>
             <p className="text-gray-600 text-lg">
-              Discover our chef's special selections
+              Découvrez les saveurs authentiques tunisiennes
             </p>
           </div>
 
@@ -129,7 +131,7 @@ export function HomePage() {
                     {dish.name}
                   </h3>
                   <div className="flex items-center justify-between">
-                    <span className="text-2xl font-bold text-[#2d5016]">
+                    <span className="text-2xl font-bold text-[#1a5f3f]">
                       {dish.price}
                     </span>
                     <div className="flex items-center">
@@ -145,45 +147,42 @@ export function HomePage() {
           <div className="text-center mt-12">
             <Link
               to="/menu"
-              className="inline-block bg-[#2d5016] text-white px-8 py-3 rounded-full hover:bg-[#234012] transition-colors duration-200"
+              className="inline-block bg-[#1a5f3f] text-white px-8 py-3 rounded-full hover:bg-[#155537] transition-colors duration-200 font-semibold"
             >
-              View Full Menu
+              👁️ Voir le Menu Complet
             </Link>
           </div>
         </div>
       </section>
 
       {/* About Section */}
-      <section className="py-20 bg-[#f5e6d3]">
+      <section className="py-20 bg-gradient-to-br from-[#f5e6d3] to-[#ede0c9]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold text-gray-900 mb-6">
-                Our Story
+                🏛️ Notre Histoire
               </h2>
               <p className="text-gray-700 text-lg mb-4">
-                At Savoria, we believe that dining is more than just eating—it's
-                an experience. Since 2015, we've been dedicated to crafting
-                exceptional dishes using only the finest, locally-sourced
-                ingredients.
+                <strong>Benna Tounsiya</strong> est un restaurant authentique dédié à la gastronomie tunisienne. Depuis notre ouverture, nous célébrons les saveurs traditionnelles du cœur de la Tunisie avec passion et fierté.
+              </p>
+              <p className="text-gray-700 text-lg mb-4">
+                Chaque plat est préparé avec des ingrédients frais et locaux, selon les recettes transmises de génération en génération par nos familles tunisiennes. Notre mission est de vous offrir une véritable expérience culinaire tunisienne.
               </p>
               <p className="text-gray-700 text-lg mb-6">
-                Our talented chefs combine traditional techniques with modern
-                innovation to create a menu that celebrates flavor, quality, and
-                creativity. Every dish tells a story, and we're honored to share
-                ours with you.
+                Du Brik croustillant au Couscous parfumé, en passant par les pâtisseries sucrées, nous vous invitons à découvrir la richesse et l'hospitalité tunisienne à travers chaque bouchée.
               </p>
               <Link
                 to="/menu"
-                className="inline-block bg-[#2d5016] text-white px-8 py-3 rounded-full hover:bg-[#234012] transition-colors duration-200"
+                className="inline-block bg-[#1a5f3f] text-white px-8 py-3 rounded-full hover:bg-[#155537] transition-colors duration-200 font-semibold"
               >
-                Discover More
+                🍽️ Découvrez Nos Plats
               </Link>
             </div>
             <div className="rounded-2xl overflow-hidden shadow-2xl">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1768697358705-c1b60333da35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDF8fHx8MTc3MjUzMDkxMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                alt="Restaurant interior"
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0dW5pc2lhbiUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvcnwwMDB8ZW58MXx8fHwxNzcyNTMwOTEyfDA&ixlib=rb-4.1.0&q=80&w=1080"
+                alt="Interior Benna Tounsiya"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -196,10 +195,10 @@ export function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              What Our Guests Say
+              Ce Que Disent Nos Clients 😊
             </h2>
             <p className="text-gray-600 text-lg">
-              Don't just take our word for it
+              Les avis authentiques de nos clients heureux
             </p>
           </div>
 
