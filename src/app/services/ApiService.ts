@@ -339,12 +339,20 @@ export class ApiService {
   // ORDERS (Commandes)
   // ========================
 
-  static async createOrder(orderData: any): Promise<ApiResponse<any>> {
-    return this.request("/orders.php", {
+static async createOrder(orderData: any): Promise<ApiResponse<any>> {
+  try {
+    const response = await fetch(`${API_BASE_URL}/orders.php?action=create`, {
       method: "POST",
+      headers: { "Content-Type": "application/json" },
+      credentials: "include",
       body: JSON.stringify(orderData),
     });
+    return await response.json();
+  } catch (error) {
+    console.error("Erreur createOrder:", error);
+    return { success: false, message: "Erreur de connexion" };
   }
+}
 
   static async getOrders(limit = 20, offset = 0): Promise<ApiResponse<any[]>> {
     return this.request(`/orders.php?limit=${limit}&offset=${offset}`);
@@ -407,42 +415,64 @@ export class ApiService {
   // ========================
   // RESERVATIONS
   // ========================
+// Créer une réservation
+static async createReservation(data: any): Promise<ApiResponse<any>> {
+  return this.request("/reservations.php?action=create", {
+    method: "POST",
+    body: JSON.stringify(data),
+  });
+}
 
-  static async createReservation(data: any): Promise<ApiResponse<any>> {
-    return this.request("/reservations.php", {
-      method: "POST",
-      body: JSON.stringify(data),
-    });
-  }
+// Récupérer toutes les réservations
+static async getReservations(limit = 20, offset = 0): Promise<ApiResponse<any[]>> {
+  return this.request(`/reservations.php?limit=${limit}&offset=${offset}`);
+}
 
-  static async getReservations(limit = 20, offset = 0): Promise<ApiResponse<any[]>> {
-    return this.request(`/reservations.php?limit=${limit}&offset=${offset}`);
-  }
+// Récupérer une réservation par ID
+static async getReservationById(id: number): Promise<ApiResponse<any>> {
+  return this.request(`/reservations.php?id=${id}`);
+}
 
-  static async getReservationById(id: number): Promise<ApiResponse<any>> {
-    return this.request(`/reservations.php?id=${id}`);
-  }
+// Mettre à jour le statut d'une réservation (admin)
+static async updateReservationStatus(id: number, status: string): Promise<ApiResponse<any>> {
+  return this.request(`/reservations.php?action=status&id=${id}`, {
+    method: "PUT",
+    body: JSON.stringify({ status }),
+  });
+}
 
-  static async updateReservation(id: number, data: any): Promise<ApiResponse<any>> {
-    return this.request(`/reservations.php?id=${id}`, {
-      method: "PUT",
-      body: JSON.stringify(data),
-    });
-  }
+// Supprimer une réservation (admin)
+static async deleteReservation(id: number): Promise<ApiResponse<any>> {
+  return this.request(`/reservations.php?id=${id}`, {
+    method: "DELETE",
+  });
+}
 
-  static async deleteReservation(id: number): Promise<ApiResponse<any>> {
-    return this.request(`/reservations.php?id=${id}`, {
-      method: "DELETE",
-    });
-  }
+// Vérifier la disponibilité des tables
+static async checkAvailability(date: string, time: string, couverts: number): Promise<ApiResponse<any>> {
+  try {
+    const response = await fetch(
+      `${API_BASE_URL}/reservations.php?action=disponibles&date=${date}&heure=${time}&couverts=${couverts}`,
+      {
+        method: "GET",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+      }
+    );
 
-  static async checkReservationAvailability(date: string, time: string, guests: number): Promise<ApiResponse<any>> {
-    return this.request(`/reservations.php?action=check&date=${date}&time=${time}&guests=${guests}`);
+    const result = await response.json();
+    console.log("checkAvailability response:", result); // debug
+    return result;
+  } catch (error) {
+    console.error("Erreur checkAvailability:", error);
+    return { success: false, message: "Erreur de connexion" };
   }
+}
 
-  static async getReservationsByDate(date: string): Promise<ApiResponse<any[]>> {
-    return this.request(`/reservations.php?date=${date}`);
-  }
+// Récupérer toutes les tables
+static async getTables(): Promise<ApiResponse<any[]>> {
+  return this.request(`/reservations.php?action=tables`);
+}
 
   // ========================
   // CONTACT
